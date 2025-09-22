@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Song Singer (Gemini)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 AI Song Singer (Gemini)</h1>
+
+        <input type="text" id="theme" placeholder="Enter a theme (e.g., Energetic Workout)">
+        <select id="mood">
+            <option value="energetic">Energetic</option>
+            <option value="happy">Happy</option>
+            <option value="calm">Calm</option>
+            <option value="sad">Sad</option>
+        </select>
+        <select id="genre">
+            <option value="electronic">Electronic</option>
+            <option value="rock">Rock</option>
+            <option value="hiphop">Hip Hop</option>
+            <option value="ambient">Ambient</option>
+        </select>
+
+        <button onclick="generateSong()">Generate Song</button>
+
+        <div id="results">
+            <h2>Lyrics</h2>
+            <pre id="lyrics"></pre>
+
+            <h2>Music Prompt</h2>
+            <pre id="musicPrompt"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
